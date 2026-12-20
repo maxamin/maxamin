@@ -1,6 +1,6 @@
 ### About Me
 
-# Hi, I'm Max Amin 👋
+# Hi, I'm MaxAmin 👋
 
 **Security Researcher · Vulnerability Research · Web3 & Application Security**
 
@@ -61,17 +61,7 @@ Any analysis of malicious software, exploits, or attack techniques is included s
 - Educate defenders
 
 I do **not** distribute, support, or endorse the use of any tooling for unauthorized access or malicious activity.  
-Vulnerabilities I discover are reported through **responsible disclosure** channels (e.g., Immunefi, vendor programs).
-
----
-
-## 📫 Connect
-
-- 💼 **LinkedIn:** [linkedin.com/in/YOUR-HANDLE](https://linkedin.com/in/YOUR-HANDLE)
-- 🐙 **GitHub:** [github.com/maxamin](https://github.com/maxamin)
-- 🛡️ **Immunefi:** [immunefi.com/profile/YOUR-HANDLE](https://immunefi.com/)
-- 🧮 **CodersRank:** [codersrank.io/profile/YOUR-HANDLE](https://codersrank.io/)
-- 📧 **Email:** your.email@example.com
+Vulnerabilities I discover are reported through **responsible disclosure**
 
 ---
 
@@ -127,7 +117,7 @@ Vulnerabilities I discover are reported through **responsible disclosure** chann
 
 
 📫 Connect with me:
-- Email: [4stalkers@protonmail.com](mailto:4stalkers@protonmail.com)
+- Email: [mohamedamineguesmi@proton.me](mailto:mohamedamineguesmi@proton.me)
 - YouTube: [Tunisian-UL](https://www.youtube.com/@Tunisian-UL)
 - Buy Me a Coffee: [Buy Me a Coffee](https://buymeacoffee.com/maxamin)
 - Ba9chich : [ba9chich.com/UL-Tunisia](https://ba9chich.com/UL-Tunisia)
