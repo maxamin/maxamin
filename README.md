@@ -1,6 +1,88 @@
 ### About Me
 
-Driven by a passion for digital defense, I'm a Cyber Security Researcher based in Tunisia 🇹🇳 , specializing in Exploit Development, and Networking. Open to collaborations on cutting-edge research. Let's discuss Cyber Security strategies, System Administration, and building robust MERN Stack applications. Stay updated with my insights on InfoSec OpenMic! 🔐🚀
+# Hi, I'm Max Amin 👋
+
+**Security Researcher · Vulnerability Research · Web3 & Application Security**
+
+I find real-world vulnerabilities and turn offensive research into defensive impact.  
+Tunisian cybersecurity researcher focused on **Web3 security, application security, low-level systems, and threat hunting**, with a development background in the MERN stack.
+
+---
+
+## 🔐 Proof of Work
+
+- 💰 **$12,350+ earned in bug bounties** on [Immunefi](https://immunefi.com/) (member since Nov 2022 · All-time rank **#488**)
+- 🏆 **Top 3% developer** on [CodersRank](https://codersrank.io/) (23+ public repos)
+- 🥇 **Top 5 C developers in Tunisia** (CodersRank)
+- 📈 **447+ GitHub contributions** in the last year
+
+> I don't just claim security skills — I have verifiable, merit-based proof from live programs and public code.
+
+---
+
+## 🎯 Focus Areas
+
+| Area | What I do |
+|---|---|
+| **Web3 Security** | Smart contract review, bug bounty hunting, vulnerability disclosure |
+| **Application Security** | Secure code review, web app pentesting, remediation guidance |
+| **Vulnerability Research** | Root-cause analysis, PoC development, responsible disclosure |
+| **Detection Engineering** | Translating offensive findings into YARA rules, IOCs, and detection logic |
+| **Low-Level & Systems** | C development, memory-level analysis, network protocol research |
+| **DevSecOps** | Security automation, CI/CD hardening, secure SDLC practices |
+
+---
+
+## 🛠️ Tech Stack
+
+**Security:** Burp Suite · Ghidra · Wireshark · YARA · Metasploit · Nmap · Frida · IDA  
+**Languages:** C · Python · JavaScript · Solidity · Bash  
+**Development:** MERN Stack (MongoDB, Express, React, Node.js)  
+**Infrastructure:** Linux · Docker · Git · CI/CD · Networking (TCP/IP, DNS, HTTP/2)
+
+---
+
+## 📂 What You'll Find Here
+
+- 🧪 **Detection rules** — YARA rules and IOC reports derived from malware and vulnerability research
+- 🔍 **Write-ups** — Vulnerability analysis with clear root cause, impact, and remediation
+- 🛠️ **Security tooling** — Automation scripts for recon, log analysis, and vulnerability management
+- 📚 **Research notes** — Web3 audit notes, protocol analysis, and defensive playbooks
+
+---
+
+## ⚖️ Research Ethics
+
+All research published here is conducted for **defensive, educational, and responsible-disclosure purposes only**.  
+Any analysis of malicious software, exploits, or attack techniques is included strictly to:
+
+- Improve detection and threat intelligence
+- Support the security community
+- Educate defenders
+
+I do **not** distribute, support, or endorse the use of any tooling for unauthorized access or malicious activity.  
+Vulnerabilities I discover are reported through **responsible disclosure** channels (e.g., Immunefi, vendor programs).
+
+---
+
+## 📫 Connect
+
+- 💼 **LinkedIn:** [linkedin.com/in/YOUR-HANDLE](https://linkedin.com/in/YOUR-HANDLE)
+- 🐙 **GitHub:** [github.com/maxamin](https://github.com/maxamin)
+- 🛡️ **Immunefi:** [immunefi.com/profile/YOUR-HANDLE](https://immunefi.com/)
+- 🧮 **CodersRank:** [codersrank.io/profile/YOUR-HANDLE](https://codersrank.io/)
+- 📧 **Email:** your.email@example.com
+
+---
+
+### 💡 Open to
+
+- Security Researcher / Vulnerability Research roles
+- Application Security & Web3 Security positions
+- SOC / Threat Hunting (offensive background → detection mindset)
+- Remote or Tunisia-based opportunities
+
+*"Break it to understand it. Understand it to defend it."*
 
 ### Skills, Technologies, and Tools
 
